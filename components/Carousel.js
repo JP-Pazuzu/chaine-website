@@ -15,7 +15,7 @@ export default function Carousel({ photos }) {
     return () => clearInterval(id);
   }, [playing]);
   return (
-    <div className="carousel">
+    <div className="carousel" role="region" aria-label="Event photos">
       <div className="track" ref={track}>{photos.map((p) => <img key={p.src} src={p.src} alt={p.alt} />)}</div>
       <div className="controls">
         <button onClick={() => move(-1)}>Previous</button>

@@ -1,6 +1,4 @@
-import Link from "next/link";
 import Carousel from "../components/Carousel";
-import Social from "../components/Social";
 import { partners } from "../content/partners";
 import { photos } from "../content/photos";
 export default function Home() {
@@ -9,7 +7,7 @@ export default function Home() {
       <div className="copy">
         <h1>A seat at the table in Scottsdale</h1>
         <p>Fine dining, good wine and lasting friendships, in a tradition that traces back to the Rôtisseurs royaux of Paris.</p>
-        <Link className="button" href="/about">Discover the Chaîne</Link>
+        <a className="button" href="#contact">Contact us</a>
       </div>
           </section>
     <Carousel photos={photos} />
@@ -22,8 +20,6 @@ export default function Home() {
       <div>
         <h2>Bailliage de Scottsdale</h2>
         <p>Our curated gatherings celebrate the Valley&apos;s culinary talent, from restaurant dinners to evenings in private homes with private chefs.</p>
-        <p><a href="mailto:membership@chainescottsdale.com">membership@chainescottsdale.com</a></p>
-        <Social />
       </div>
       <div className="venues"><h2>Previous Events</h2><ul>{["Tarbell’s","Vincent on Camelback","Wrigley Mansion","Wayward Scottsdale","Chilte","Anhelo","Belmont"].map((r) => <li key={r}>{r}</li>)}</ul></div>
     </section>
@@ -46,6 +42,14 @@ export default function Home() {
       <img className="seal" src="/chaine.jpg" alt="Chaîne des Rôtisseurs emblem" />
       <img src="/mondiale.jpg" alt="Société Mondiale du Vin USA emblem" />
       <div><h2>Société Mondiale du Vin</h2><p>For members with a special interest in wine and crafted beverages, Mondiale promotes their enjoyment, knowledge and understanding. It is open to Chaîne members in good standing.</p></div>
+    </section>
+    <section className="contact" id="contact">
+      <div>
+        <h2>Contact us</h2>
+        <p>For membership and general questions, email us.</p>
+        <p><a className="button" href="mailto:membership@chainescottsdale.com">membership@chainescottsdale.com</a></p>
+        <p><a href="https://www.instagram.com/chaine.scottsdale/">Instagram: @chaine.scottsdale</a><br /><a href="https://www.facebook.com/Scottsdale2018/">Facebook: Scottsdale2018</a></p>
+      </div>
     </section>
   </>);
 }

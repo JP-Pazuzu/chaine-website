@@ -68,3 +68,10 @@ h1,h2,.brand,.story strong{font-family:"Cormorant Garamond",Garamond,serif;font-
 .shot img.event{display:block}
 .badge{left:14px;bottom:14px}
 .partners .badge img,.partners .badge img[src="/badge-mondiale.png"]{width:52px;height:52px}
+.contact{text-align:center;background:var(--navy);color:#fff}.contact h2{color:#fff;font-size:2.8rem;margin-top:0}.contact a{color:#fff;text-decoration:underline}.contact a.button{text-decoration:none;overflow-wrap:anywhere;max-width:100%}
+footer{border-top:1px solid var(--band)}
+section[id]{scroll-margin-top:1rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:600px){header{justify-content:center}.brand{font-size:1.25rem}.brand img{width:80px;height:80px;margin:20px 12px 20px 0}nav{padding-bottom:1rem;align-items:center;flex-wrap:wrap;justify-content:center}}
+@media(max-width:480px){.contact a.button{font-size:.95rem;padding:.8rem .7rem}}
