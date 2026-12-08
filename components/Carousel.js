@@ -18,7 +18,11 @@ export default function Carousel({ photos }) {
     <div className="carousel" role="region" aria-label="Event photos">
       <div className="track" ref={track} tabIndex={0}
         onMouseEnter={() => setPlaying(false)} onMouseLeave={() => setPlaying(true)}
-        onTouchStart={() => setPlaying(false)} onFocus={() => setPlaying(false)} onBlur={() => setPlaying(true)}>{photos.map((p) => <img key={p.src} src={p.src} alt={p.alt} />)}</div>
+        onTouchStart={() => setPlaying(false)} onFocus={() => setPlaying(false)} onBlur={() => setPlaying(true)}>{photos.map((p) => (
+          <div className="frame" key={p.src}>
+            <img className="blur" src={p.src} alt="" aria-hidden="true" />
+            <img className="photo" src={p.src} alt={p.alt} />
+          </div>))}</div>
     </div>
   );
 }
