@@ -75,3 +75,7 @@ section[id]{scroll-margin-top:1rem}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:600px){header{justify-content:center}.brand{font-size:1.25rem}.brand img{width:80px;height:80px;margin:20px 12px 20px 0}nav{padding-bottom:1rem;align-items:center;flex-wrap:wrap;justify-content:center}}
 @media(max-width:480px){.contact a.button{font-size:.95rem;padding:.8rem .7rem}}
+/* carousel: show whole photos, never crop heads */
+.track{justify-content:safe center;align-items:center}
+.track img{flex:0 0 auto;width:auto;height:520px;object-fit:contain}
+@media(max-width:800px){.track img{width:88%;height:auto}}

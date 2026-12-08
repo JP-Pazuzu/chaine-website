@@ -48,7 +48,6 @@ export default function Home() {
         <h2>Contact us</h2>
         <p>For membership and general questions, email us.</p>
         <p><a className="button" href="mailto:membership@chainescottsdale.com">membership@chainescottsdale.com</a></p>
-        <p><a href="https://www.instagram.com/chaine.scottsdale/">Instagram: @chaine.scottsdale</a><br /><a href="https://www.facebook.com/profile.php?id=61552652531351">Find us on Facebook</a></p>
       </div>
     </section>
   </>);
