@@ -30,8 +30,8 @@ export default function Home() {
           <div className="shot">
             {p.photo ? <img className="event" src={p.photo} alt={p.restaurant} /> : <div className="nophoto">Event photo</div>}
             <span className="badge">
-              <img src="/badge-chaine.png" alt="Chaîne event" />
-              {p.event === "mondiale" && <img src="/badge-mondiale.png" alt="Société Mondiale du Vin event" />}
+              <img src="/images/logos/badge-chaine.png" alt="Chaîne event" />
+              {p.event === "mondiale" && <img src="/images/logos/badge-mondiale.png" alt="Société Mondiale du Vin event" />}
             </span>
           </div>
           <h3>{p.restaurant}</h3><p className="chef">Chef {p.chef.replace(/^Chef\s+/i, "")}</p><p>{p.style}</p>
@@ -39,8 +39,8 @@ export default function Home() {
       </ul>
     </section>
     <section className="wine">
-      <img className="seal" src="/chaine.jpg" alt="Chaîne des Rôtisseurs emblem" />
-      <img src="/mondiale.jpg" alt="Société Mondiale du Vin USA emblem" />
+      <img className="seal" src="/images/logos/chaine.jpg" alt="Chaîne des Rôtisseurs emblem" />
+      <img src="/images/logos/mondiale.jpg" alt="Société Mondiale du Vin USA emblem" />
       <div><h2>Société Mondiale du Vin</h2><p>For members with a special interest in wine and crafted beverages, Mondiale promotes their enjoyment, knowledge and understanding. It is open to Chaîne members in good standing.</p></div>
     </section>
     <section className="contact" id="contact">
