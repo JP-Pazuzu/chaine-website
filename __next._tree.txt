@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2joezekudnfy5.css","style"]
+:HL["/_next/static/chunks/1uc22kqz2yib9.css","style"]
 :HC["/",""]
 :HL["/chaine.jpg","image"]
 :HL["/partner-wrigley.jpg","image"]
@@ -10,4 +10,4 @@
 :HL["/partner-belmont.jpg","image"]
 :HL["/mondiale.jpg","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"gWwKuDUZLBrBZWFL2tb88","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Dp5QvrtFcvjGFicUZl8_V","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
