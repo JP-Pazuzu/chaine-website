@@ -21,7 +21,7 @@ export default function Home() {
         <h2>Bailliage de Scottsdale</h2>
         <p>Our curated gatherings celebrate the Valley&apos;s culinary talent, from restaurant dinners to evenings in private homes with private chefs.</p>
       </div>
-      <div className="venues"><h2>Previous Events</h2><ul>{["Tarbell’s","Vincent on Camelback","Wrigley Mansion","Wayward Scottsdale","Chilte","Anhelo","Belmont"].map((r) => <li key={r}>{r}</li>)}</ul></div>
+      <div className="venues"><h2>Previous Events</h2><ul>{["Tarbell’s","Vincent on Camelback","Wrigley Mansion/Geordie's","Wayward Scottsdale","Chilte","Anhelo","Belmont"].map((r) => <li key={r}>{r}</li>)}</ul></div>
     </section>
     <section className="partners" id="partners">
       <h2>Chaîne des Rôtisseurs Recognized Restaurant Partners</h2>
@@ -48,7 +48,7 @@ export default function Home() {
         <h2>Contact us</h2>
         <p>For membership and general questions, email us.</p>
         <p><a className="button" href="mailto:membership@chainescottsdale.com">membership@chainescottsdale.com</a></p>
-        <p><a href="https://www.instagram.com/chaine.scottsdale/">Instagram: @chaine.scottsdale</a><br /><a href="https://www.facebook.com/Scottsdale2018/">Facebook: Scottsdale2018</a></p>
+        <p><a href="https://www.instagram.com/chaine.scottsdale/">Instagram: @chaine.scottsdale</a><br /><a href="https://www.facebook.com/profile.php?id=61552652531351">Find us on Facebook</a></p>
       </div>
     </section>
   </>);
