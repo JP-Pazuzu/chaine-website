@@ -45,9 +45,7 @@ export default function Home() {
     <section className="wine">
       <img className="seal" src="/chaine.jpg" alt="Chaîne des Rôtisseurs emblem" />
       <img src="/mondiale.jpg" alt="Société Mondiale du Vin USA emblem" />
-      <div><h2>Société Mondiale du Vin</h2>
-        <p>Many of our members have a special interest in wine as collectors, producers, and those learning more about wine or other crafted beverages. To accommodate those members, the Société Mondiale du Vin (“Mondiale”) was created to promote the enjoyment, knowledge and understanding of fine wines and crafted beverages.</p>
-        <p>Only members in good standing of the Chaîne des Rôtisseurs may be members of Mondiale. A person — professionally involved in the wine and spirits industry or an amateur connoisseur with special interest and knowledge of wine and crafted spirits — seeking membership in the Société Mondiale du Vin, must complete an application and have his or her Bailli approve of the application and process it through the National Office.</p></div>
+      <div><h2>Société Mondiale du Vin</h2><p>For members with a special interest in wine and crafted beverages, Mondiale promotes their enjoyment, knowledge and understanding. It is open to Chaîne members in good standing.</p></div>
     </section>
   </>);
 }
