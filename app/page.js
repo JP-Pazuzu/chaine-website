@@ -34,11 +34,11 @@ export default function Home() {
           <div className="shot">
             {p.photo ? <img className="event" src={p.photo} alt={p.restaurant} /> : <div className="nophoto">Event photo</div>}
             <span className="badge">
-              <img src="/chaine.jpg" alt="Chaîne event" />
-              {p.event === "mondiale" && <img src="/mondiale.jpg" alt="Société Mondiale du Vin event" />}
+              <img src="/badge-chaine.png" alt="Chaîne event" />
+              {p.event === "mondiale" && <img src="/badge-mondiale.png" alt="Société Mondiale du Vin event" />}
             </span>
           </div>
-          <h3>{p.restaurant}</h3><p className="chef">{p.chef}</p><p>{p.style}</p>
+          <h3>{p.restaurant}</h3><p className="chef">Chef {p.chef.replace(/^Chef\s+/i, "")}</p><p>{p.style}</p>
         </li>))}
       </ul>
     </section>
